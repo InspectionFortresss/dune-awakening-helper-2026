@@ -1,2 +1,236 @@
-# dune-awakening-helper-2026
-🏜️ Dune Awakening Hack 2026 - undetected private cheat for Windows 10/11. God mode, unlimited health, infinite stamina, no dehydration, free building, free crafting, unlock all research, add resources, spawn items, fly, teleport, sandworm immunity, set time of day, game speed, streamproof. Steam and Xbox. All servers
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=D4A017&center=true&vCenter=true&width=1100&height=130&lines=DUNE+AWAKENING+HACK+2026;GOD+MODE+%7C+INF+RESOURCES+%7C+FLY;DOMINATE+ARRAKIS" alt="Dune Awakening Hack 2026" />
+
+<br/>
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/4a1783ae-3a58-4bf8-a67d-92f3f1914b19" />
+
+<img src="https://img.shields.io/badge/Status-UNDETECTED-D4A017?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=D4A017" />
+<img src="https://img.shields.io/badge/Platform-Windows_10%2F11-D4A017?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Type-Private_Cheat-1A1A1A?style=for-the-badge&labelColor=D4A017" />
+<img src="https://img.shields.io/badge/Steam_%2F_Xbox-1A1A1A?style=for-the-badge&labelColor=D4A017" />
+<img src="https://img.shields.io/badge/Works_Everywhere-D4A017?style=for-the-badge&labelColor=1A1A1A" />
+
+</div>
+
+<br/>
+
+# 🏜️ DUNE: AWAKENING HACK 2026
+
+**Private Cheat. God Mode, Infinite Resources, Fly.**
+
+Works on PC. Steam / Xbox. All servers.
+
+---
+
+## 📖 About
+
+Dune: Awakening is the survival MMO on Arrakis — harvest spice, build bases, tame sandworms, and survive the heat. This private cheat gives you the power that the desert denies: **God Mode**, **infinite water and power**, **free building**, **item spawning**, **fly**, and **sandworm control**. Built for players who want to dominate the server, not grind for weeks.
+
+**Private Cheat.** Run the loader, press INSERT, and the menu opens in-game.
+
+---
+
+## 🔗 Download
+
+[![Download Dune Awakening Hack 2026](https://img.shields.io/badge/DOWNLOAD-HERE-D4A017?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
+
+---
+
+## 🚀 How To Use
+
+1. Download the archive from the link above
+2. Extract to any folder
+3. **Disable Windows Defender real-time protection** (add exclusion)
+4. Close all overlays (NVIDIA, Discord, ReShade, Overwolf)
+5. Run Steam as Administrator
+6. Set the game to **Borderless or Windowed**
+7. Run the **.exe** as Administrator
+8. Launch **Dune: Awakening** via Steam or Xbox app
+9. The cheat **auto-attaches** to the game process
+10. Press **INSERT** to open the menu
+11. Press **DELETE** as panic key
+
+**Works on:** Official servers, private servers, and self-hosted sessions.
+
+---
+
+## 🔥 Features
+
+### Combat & Survival
+- **God Mode** — Never take damage, including radiation
+- **Unlimited Health** — Health locked at max
+- **Unlimited Stamina** — Sprint forever
+- **Unlimited Power** — Energy never drains
+- **No Dehydration** — Water needs ignored
+- **No Heatstroke** — Survive the sun
+- **Infinite Ammo** — Never reload
+- **Rapid Fire (4x)** — Four times fire rate
+- **Instant Ability Cooldowns** — Spam skills
+- **Damage Multiplier** — Adjustable damage output
+- **One-Hit Kill** — Kill anything instantly
+- **Keep Items on Death** — No loot loss
+
+### Resources & Progression
+- **Add Solari Credits** — Instant currency
+- **Add Resources** — Spawn any material
+- **Add Tools & Supplies** — Spawn gear
+- **Add Weapon / Armor / Consumable** — Spawn anything
+- **Item Amount** — Set spawn quantity
+- **Free Building** — No material cost
+- **Free Crafting** — No material cost
+- **Fast Crafting** — Instant crafts
+- **Unlock All Research** — Skip tech tree
+- **Set Skill Points** — Max your build
+- **Unlock All Skills** — Everything unlocked
+- **Add XP** — Instant levels
+- **Bigger Backpack** — More inventory space
+- **Harvest Rate Multiplier** — Farm faster
+
+### Movement & World
+- **Run Speed** — Adjustable movement
+- **Fly** — Free flight
+- **Unlimited Jumps** — Never touch ground
+- **Ornithopter Speed** — Faster flight
+- **Infinite Vehicle Fuel** — No refueling
+- **Vehicle Speed** — Adjustable
+- **Teleport to Location** — Fast travel
+- **Teleport to Nearest Character** — Instant movement
+- **Set Time of Day** — Control the sun
+- **Freeze Time** — Stop the clock
+- **Game Speed** — Speed up or slow down
+
+### Sandworms & NPCs
+- **Sandworms Ignore Player** — Walk without attracting worms
+- **Calm Sandworms** — Stop worm attacks
+- **Worm Immunity** — Full protection
+- **Invisible to NPCs** — Stealth mode
+
+### Utility
+- **Config System** — Save and load profiles
+- **Menu Keybind** — Change INSERT to anything
+- **Panic Key** — Quick unload
+- **Streamproof** — Hidden from recording software
+
+---
+
+## ⚙️ Built-In Modes
+
+**God Mode** — God Mode + Unlimited Health + No Dehydration + No Heatstroke. Unkillable in the desert.
+
+**Builder Mode** — Free Building + Free Crafting + Unlock All Research + Bigger Backpack. Build anything instantly.
+
+**Speedrunner Mode** — Fly + Run Speed + Game Speed + Teleport. Cross Arrakis in seconds.
+
+**Worm Tamer Mode** — Worm Immunity + Calm Sandworms + Fly. Ride the desert without fear.
+
+---
+
+## 💀 All Modules Working
+
+| Module | Status |
+|--------|--------|
+| God Mode | ✅ |
+| Unlimited Health | ✅ |
+| Unlimited Stamina | ✅ |
+| Unlimited Power | ✅ |
+| No Dehydration | ✅ |
+| No Heatstroke | ✅ |
+| Infinite Ammo | ✅ |
+| Rapid Fire | ✅ |
+| Instant Cooldowns | ✅ |
+| Damage Multiplier | ✅ |
+| Add Solari Credits | ✅ |
+| Add Resources | ✅ |
+| Add Weapon / Armor | ✅ |
+| Free Building | ✅ |
+| Free Crafting | ✅ |
+| Unlock All Research | ✅ |
+| Set Skill Points | ✅ |
+| Unlock All Skills | ✅ |
+| Add XP | ✅ |
+| Bigger Backpack | ✅ |
+| Run Speed | ✅ |
+| Fly | ✅ |
+| Unlimited Jumps | ✅ |
+| Infinite Vehicle Fuel | ✅ |
+| Teleport | ✅ |
+| Set Time of Day | ✅ |
+| Game Speed | ✅ |
+| Sandworms Ignore Player | ✅ |
+| Calm Sandworms | ✅ |
+| Invisible to NPCs | ✅ |
+| Streamproof | ✅ |
+
+---
+
+## 📜 Changelog
+
+**v2.0.0** — Dune: Awakening Hack released. God Mode, Infinite Resources, Free Building, Item Spawning, Fly, Teleport, Sandworm Control, Streamproof.
+
+**v1.0.0** — Initial release.
+
+---
+
+## 🛡️ Compatibility
+
+| Platform | Status |
+|----------|--------|
+| Windows 10/11 (64-bit) | ✅ Working |
+| Steam | ✅ Working |
+| Xbox App | ✅ Working |
+| Official Servers | ✅ Working |
+| Private Servers | ✅ Working |
+| Self-Hosted | ✅ Working |
+
+---
+
+## 💻 System Requirements
+
+| Component | Minimum |
+|-----------|---------|
+| OS | Windows 10/11 (64-bit) |
+| Game Version | Latest patch |
+| Rights | Administrator |
+
+---
+
+## ❓ FAQ
+
+**Q: What is Dune: Awakening?** — A survival MMO on Arrakis. Harvest spice, build bases, tame sandworms, and survive the heat.
+
+**Q: Does it work on all servers?** — Yes. Official, private, and self-hosted sessions are all supported.
+
+**Q: Does it always work?** — Yes. Updated after every game patch to stay working.
+
+**Q: Why do I need Borderless mode?** — The overlay needs windowed mode to render ESP properly. Fullscreen exclusive blocks it.
+
+**Q: Why does my anti-cheat flag errors?** — Close NVIDIA, Discord, ReShade, and Overwolf overlays before launching.
+
+**Q: What makes this different from other cheats?** — Private build with streamproof overlay, works on all server types, updated after every patch. No other cheat for Dune: Awakening offers the same package.
+
+---
+
+## 📥 Download Dune: Awakening Hack 2026
+
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-HERE-D4A017?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=34&pause=500&color=D4A017&center=true&vCenter=true&width=1000&height=80&lines=THANK+YOU+FOR+USING+DUNE+HACK;DOMINATE+ARRAKIS;STAY+UNDETECTED" alt="Thank you" />
+
+<br/>
+
+[![Discord](https://img.shields.io/badge/Discord-Join_Server-D4A017?style=for-the-badge&logo=discord&logoColor=1A1A1A)](https://discord.gg/duneawakening)
+[![Telegram](https://img.shields.io/badge/Telegram-Join_Channel-1A1A1A?style=for-the-badge&logo=telegram&logoColor=D4A017)](https://t.me/duneawakening)
+
+<br/>
+
+[![License](https://img.shields.io/badge/License-Private-D4A017?style=flat-square&logo=github&labelColor=1A1A1A)](https://github.com)
+[![Status](https://img.shields.io/badge/Status-UNDETECTED-1A1A1A?style=flat-square&labelColor=D4A017)](https://github.com)
+[![Version](https://img.shields.io/badge/Version-v2.0.0-D4A017?style=flat-square&labelColor=1A1A1A)](https://github.com)
+
+</div>
